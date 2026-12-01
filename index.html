@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Lift Forever — Online Personal Training</title>
+<title>Lift Forever — Small-Group Training in Tatamagouche</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;0,9..144,900;1,9..144,500;1,9..144,600&family=Work+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -282,6 +282,27 @@
   .card .btn{justify-content:center; width:100%;}
   .card.featured .btn-primary{background:var(--amber); color:var(--forest-deep);}
 
+  /* ---- Programs extras ---- */
+  .section-head p{color:var(--ink-soft); margin:14px 0 0;}
+  .cards.two{grid-template-columns:repeat(2,1fr);}
+  @media (max-width:900px){ .cards.two{grid-template-columns:1fr;} }
+  #online{border-top:none;}
+  .card.featured .price span{color:#9CC1A5;}
+  .nav-links a.btn{padding:10px 20px; font-size:0.9rem; border-bottom:1px solid transparent;}
+
+  /* ---- Schedule placeholder ---- */
+  .schedule{padding:96px 0;}
+  .schedule .section-head{margin-bottom:36px;}
+  .schedule-box{
+    background:var(--paper);
+    border:1.5px dashed var(--ink-soft);
+    border-radius:6px;
+    padding:48px 32px;
+    text-align:center;
+  }
+  .schedule-box h3{font-size:1.4rem; margin-bottom:10px;}
+  .schedule-box p{color:var(--ink-soft); max-width:52ch; margin:0 auto 26px;}
+
   /* ---- Testimonials ---- */
   .testimonials{padding:96px 0;}
   .t-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:24px;}
@@ -340,8 +361,10 @@
       <ul class="nav-links">
         <li><a href="#how">How it works</a></li>
         <li><a href="#programs">Programs</a></li>
+        <li><a href="#schedule">Schedule</a></li>
+        <li><a href="#online">Online coaching</a></li>
         <li><a href="#about">About</a></li>
-        <li><a href="consult.html" class="btn btn-primary">Book a free consult</a></li>
+        <li><a href="consult.html" class="btn btn-primary">Try a class</a></li>
       </ul>
     </nav>
   </div>
@@ -350,14 +373,14 @@
 <section class="hero">
   <div class="wrap">
     <div>
-      <span class="eyebrow">Online personal training</span>
+      <span class="eyebrow">Small-group training · Tatamagouche, NS</span>
       <h1>Strong looks different on everyone<br><span class="accent">Let’s find yours</span><br></h1>
-      <p class="lede">No fitness background required. No home gym required. Just a coach in your corner, a plan built around your actual life, and small lifts that add up — for good, this time.</p>
+      <p class="lede">In-person classes at 91 Main Street, in groups of 3 to 6. No fitness background required. Just a coach who knows your name, a workout built around your actual life, and small lifts that add up — for good, this time.</p>
       <div class="cta-row">
-        <a href="consult.html" class="btn btn-primary">Book a free consult →</a>
-        <a href="#how" class="btn btn-ghost">See how it works</a>
+        <a href="consult.html" class="btn btn-primary">Try a class →</a>
+        <a href="#schedule" class="btn btn-ghost">See the schedule</a>
       </div>
-      <p class="trust-line">CERTIFIED PERSONAL TRAINER · 100% VIRTUAL · CHECK-INS THAT ACTUALLY HAPPEN</p>
+      <p class="trust-line">CERTIFIED PERSONAL TRAINER · SMALL GROUPS OF 3–6 · TATAMAGOUCHE, NS</p>
     </div>
     <div class="lift-graph">
       <div class="cap"><span>Consistency, tracked</span><span>12 weeks</span></div>
@@ -377,13 +400,13 @@
       </div>
       <div class="reveal">
         <span class="mark">02</span>
-        <h3>You don't need a home gym.</h3>
-        <p>Bodyweight, bands, dumbbells, a commercial gym — plans built around your equipment, not the other way around.</p>
+        <h3>You don't need to bring anything.</h3>
+        <p>The equipment is at the studio. Every exercise has an easier and a harder option, so the workout fits you, not the other way around.</p>
       </div>
       <div class="reveal">
         <span class="mark">03</span>
         <h3>You need someone who notices when you go quiet.</h3>
-        <p>Real check-ins, real adjustments. If a week goes sideways, the plan bends — it doesn't just sit there judging you.</p>
+        <p>With only 3 to 6 people in a class, your coach sees your form, remembers your goals, and notices when you haven't been in for a while.</p>
       </div>
     </div>
   </div>
@@ -398,23 +421,23 @@
     <div class="steps">
       <div class="step reveal">
         <span class="num">01</span>
-        <h3>Free consult</h3>
-        <p>A real conversation about your goals, your schedule, and what's actually gotten in the way before.</p>
+        <h3>Try a class</h3>
+        <p>Send a request and Mat follows up to find a class that suits you. Come see the studio and find out if it feels right.</p>
       </div>
       <div class="step reveal">
         <span class="num">02</span>
-        <h3>Custom program</h3>
-        <p>Training plan built for your equipment and time, with nutrition guidance that fits your plate — vegan or not.</p>
+        <h3>Meet your group</h3>
+        <p>Small groups with a mix of ages and fitness levels. Nobody is behind, and nobody gets lost in the crowd.</p>
       </div>
       <div class="step reveal">
         <span class="num">03</span>
-        <h3>Weekly check-ins</h3>
-        <p>Form checks over video, honest feedback, and a plan that adjusts as your life does.</p>
+        <h3>Train with a coach</h3>
+        <p>Hands-on form coaching in every session, with honest feedback and options that adjust to how you're feeling that day.</p>
       </div>
       <div class="step reveal">
         <span class="num">04</span>
         <h3>Keep lifting</h3>
-        <p>We recalibrate every few weeks so progress doesn't stall — and doesn't burn you out either.</p>
+        <p>Come to classes each week, and add one-on-one sessions whenever you want more focus. Progress that doesn't stall or burn you out.</p>
       </div>
     </div>
   </div>
@@ -424,7 +447,66 @@
   <div class="wrap">
     <div class="section-head">
       <span class="eyebrow">Programs</span>
-      <h2>Pick a level of support, not a level of difficulty.</h2>
+      <h2>Train in person, in a group or one-on-one.</h2>
+    </div>
+    <div class="cards two">
+      <div class="card featured reveal">
+        <span class="tier-label">Small group</span>
+        <h3>Group class</h3>
+        <div class="price">$20<span> / session</span></div>
+        <p class="desc">Coach-led strength training with 3 to 6 people. The easiest way to get started.</p>
+        <ul class="feat-list">
+          <li>Groups of 3 to 6 people</li>
+          <li>All ages and fitness levels welcome</li>
+          <li>Form coaching in every session</li>
+          <li>All equipment provided</li>
+          <li>Discounts on session packs</li>
+        </ul>
+        <a href="consult.html" class="btn btn-primary">Try a class</a>
+      </div>
+      <div class="card reveal">
+        <span class="tier-label">1-on-1</span>
+        <h3>Individual training</h3>
+        <div class="price">$45<span> / session</span></div>
+        <p class="desc">Your coach's full attention, with a plan built around your goals and your schedule.</p>
+        <ul class="feat-list">
+          <li>A plan built around your goals</li>
+          <li>Full attention on your technique</li>
+          <li>Good for injuries, comebacks, or specific goals</li>
+          <li>Discounts on session packs</li>
+        </ul>
+        <a href="consult.html" class="btn btn-ghost">Ask about 1-on-1</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--
+  SCHEDULE PLACEHOLDER
+  When the class times are final, replace the box below with the real schedule,
+  or with a "View schedule and book" button that links to your booking platform
+  (for example your Vagaro page). Delete this comment when you're done.
+-->
+<section class="schedule" id="schedule">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Class schedule</span>
+      <h2>Class times are coming soon.</h2>
+    </div>
+    <div class="schedule-box reveal">
+      <h3>The weekly schedule is being finalized.</h3>
+      <p>Classes will run at 91 Main Street, Tatamagouche. Send a request and you'll be among the first to hear when times are posted and online booking opens.</p>
+      <a href="consult.html" class="btn btn-primary">Try a class →</a>
+    </div>
+  </div>
+</section>
+
+<section class="programs" id="online">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Online coaching</span>
+      <h2>Not nearby? Train with Mat online.</h2>
+      <p>Same approach, delivered remotely: a custom program, check-ins, and a coach who notices when you go quiet. Pick a level of support, not a level of difficulty.</p>
     </div>
     <div class="cards">
       <div class="card reveal">
@@ -438,10 +520,10 @@
           <li>Exercise video library</li>
           <li>Message support, 48hr reply</li>
         </ul>
-        <a href="consult.html" class="btn btn-primary">Get started</a>
+        <a href="consult.html" class="btn btn-primary">Ask about online</a>
       </div>
-      <div class="card featured reveal">
-        <span class="tier-label">Most popular</span>
+      <div class="card reveal">
+        <span class="tier-label">Full support</span>
         <h3>Build</h3>
         <div class="price">$159<span> / month</span></div>
         <p class="desc">The full partnership — for people ready to make this stick.</p>
@@ -452,7 +534,7 @@
           <li>Message support, same-day reply</li>
           <li>Plan adjusts every 3 weeks</li>
         </ul>
-        <a href="consult.html" class="btn btn-primary">Get started</a>
+        <a href="consult.html" class="btn btn-primary">Ask about online</a>
       </div>
       <div class="card reveal">
         <span class="tier-label">1-on-1</span>
@@ -465,7 +547,7 @@
           <li>Direct messaging, daily</li>
           <li>Priority scheduling</li>
         </ul>
-        <a href="consult.html" class="btn btn-ghost">Get started</a>
+        <a href="consult.html" class="btn btn-ghost">Ask about online</a>
       </div>
     </div>
   </div>
@@ -502,8 +584,8 @@
       <h2>Hi, I'm Mat.</h2>
       <p class="cred">CERTIFIED PERSONAL TRAINER</p>
       <p>I got into this work because I've seen too many people get scared off fitness by programs built for people who were already fit. Lift Forever exists for everyone else — the person starting from zero, coming back after a long break, or just tired of plans that don't fit their actual life.</p>
-      <p>Every program is built around you: your schedule, your equipment, your relationship with food. My job is to make the next lift a little easier than the last one — and to still be doing this with you a year from now.</p>
-      <a href="consult.html" class="btn btn-primary">Book a free consult →</a>
+      <p>Whether it's a small-group class at the studio or one-on-one coaching, the goal is the same: make the next lift a little easier than the last one — and still be doing this with you a year from now.</p>
+      <a href="consult.html" class="btn btn-primary">Try a class →</a>
     </div>
   </div>
 </section>
@@ -511,10 +593,10 @@
 <section class="final-cta" id="cta">
   <div class="wrap">
     <span class="eyebrow">Ready when you are</span>
-    <h2>Your first lift is a 20-minute call.</h2>
-    <p>No pressure, no sales script — just a conversation about where you're starting from and whether this is a good fit.</p>
+    <h2>Your first lift is one class away.</h2>
+    <p>No pressure, no sales script. Come see the studio, meet the group, and find out if it's a good fit.</p>
     <div class="cta-row">
-      <a href="consult.html" class="btn btn-primary">Book your free consult →</a>
+      <a href="consult.html" class="btn btn-primary">Try a class →</a>
     </div>
   </div>
 </section>
@@ -523,11 +605,13 @@
   <div class="wrap">
     <div>
       <div class="logo">Lift <em>Forever</em></div>
-      <div class="fine">© 2026 Lift Forever. Online personal training.</div>
+      <div class="fine">© 2026 Lift Forever. Small-group training at 91 Main Street, Tatamagouche, NS. Online coaching also available.</div>
     </div>
     <ul class="flinks">
       <li><a href="#how">How it works</a></li>
       <li><a href="#programs">Programs</a></li>
+      <li><a href="#schedule">Schedule</a></li>
+      <li><a href="#online">Online coaching</a></li>
       <li><a href="#about">About</a></li>
     </ul>
   </div>
