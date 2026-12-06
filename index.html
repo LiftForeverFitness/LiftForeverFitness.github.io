@@ -301,6 +301,8 @@
     text-align:center;
   }
   .schedule-box h3{font-size:1.4rem; margin-bottom:10px;}
+  .schedule-embed{background:var(--paper); border:1px solid rgba(0,0,0,.08); border-radius:6px; padding:24px 16px; min-height:220px; overflow-x:auto;}
+  .schedule-fallback{margin-top:24px;}
   .schedule-actions{display:flex; gap:14px; justify-content:center; flex-wrap:wrap;}
   .schedule-box p{color:var(--ink-soft); max-width:52ch; margin:0 auto 26px;}
 
@@ -484,22 +486,26 @@
 
 <!--
   SCHEDULE SECTION
-  Class times are still being decided. Once they are final, the Vagaro page
-  will show them and handle booking. Update the text below to match.
+  The booking calendar below is the embed code from Vagaro (pasted exactly as
+  Vagaro gave it). To change what it shows, edit it in your Vagaro account.
+  Don't edit the code between the two "VAGARO WIDGET" comments.
 -->
 <section class="schedule" id="schedule">
   <div class="wrap">
     <div class="section-head">
       <span class="eyebrow">Class schedule</span>
-      <h2>Class times are coming soon.</h2>
+      <h2>Book your next class.</h2>
+      <p>Classes run at 91 Main Street, Tatamagouche. Pick a class below to reserve your spot.</p>
     </div>
-    <div class="schedule-box reveal">
-      <h3>The weekly schedule is being finalized.</h3>
-      <p>Classes will run at 91 Main Street, Tatamagouche. Booking is handled online through Vagaro, and you can send a request below if you'd like to hear when times are posted.</p>
-      <div class="schedule-actions">
-        <a href="https://www.vagaro.com/liftforeverfitness" class="btn btn-primary" target="_blank" rel="noopener">View schedule &amp; book on Vagaro →</a>
-        <a href="consult.html" class="btn btn-ghost">Try a class</a>
-      </div>
+    <div class="schedule-embed">
+<!-- VAGARO WIDGET START -->
+<div id='frameTitle' class='embedded-widget-title' style='font-size: 23px; color: #333;font-family:Arial, Helvetica, sans-serif; line-height:24px; padding: 18px 10px 8px; text-align: center; -webkit-box-sizing: border-box; -moz-box-sizing: border-box; box-sizing: border-box;'></div>
+<div class="vagaro" style="width:250px; padding:0; border:0; margin:0 auto; text-align:center;"><style>.vagaro a {font-size:14px; color:#AAA; text-decoration:none;}</style><a href="https://www.vagaro.com/pro/">Powered by Vagaro</a>&nbsp;<a href="https://www.vagaro.com/pro/salon-software">Salon Software</a>,&nbsp;<a href="https://www.vagaro.com/pro/spa-software">Spa Software</a>&nbsp;&amp;&nbsp;<a href="https://www.vagaro.com/pro/fitness-software">Fitness Software</a><script type="text/javascript" defer src="https://www.vagaro.com//resources/WidgetEmbeddedLoader/OZqqEJKuC30cT3qmV35y6RuRFXoSlXYO61Cq7fYO61WO4pkUcvCu7gevEhAJDXwQ4pcUbfY?v=cXR1AuSs25rkucQ1Wz4nAghgWVqdKg6OUx3dru0YzGk#"></script></div>
+<!-- VAGARO WIDGET END -->
+    </div>
+    <div class="schedule-actions schedule-fallback">
+      <a href="https://www.vagaro.com/liftforeverfitness" class="btn btn-ghost" target="_blank" rel="noopener">Open the booking page on Vagaro →</a>
+      <a href="consult.html" class="btn btn-ghost">Not sure yet? Try a class</a>
     </div>
   </div>
 </section>
