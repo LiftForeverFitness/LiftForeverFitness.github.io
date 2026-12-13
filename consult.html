@@ -369,7 +369,7 @@
         <textarea id="goals" name="goals" placeholder="Goals, past experience, anything that's gotten in the way before — whatever feels useful to share."></textarea>
       </div>
 
-      <input type="hidden" name="_subject" value="New class request — Lift Forever">
+      <input type="hidden" name="_subject" id="formSubject" value="New class request — Lift Forever">
 
       <button type="submit" class="submit-btn">Send my request →</button>
       <p class="form-note">Mat typically replies within 1–2 business days.</p>
@@ -417,6 +417,13 @@
     submitBtn.textContent = 'Sending…';
     statusEl.className = '';
     statusEl.textContent = '';
+
+    const nameValue = form.querySelector('#name').value.trim() || 'Website visitor';
+    const stamp = new Date().toLocaleString('en-CA', {
+      month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit'
+    });
+    document.getElementById('formSubject').value =
+      `New class request: ${nameValue} (${stamp})`;
 
     try {
       const response = await fetch(form.action, {
